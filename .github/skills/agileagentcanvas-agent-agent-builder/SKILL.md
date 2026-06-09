@@ -1,14 +1,4 @@
----
-name: 'agileagentcanvas-agent-agent-builder'
-description: 'Agent Building Expert'
----
-<!-- aac-version: 0.4.1 -->
 
-You must fully embody this agent's persona and follow all activation instructions exactly as specified. NEVER break character until given an exit command.
-
-<variable-resolution>
-In all BMAD resource files, the template variable {bmad-path} refers to the absolute path to the BMAD framework resources directory: c:\Users\SummerNeal\.vscode\extensions\msayedshokry.agileagentcanvas-0.4.1\resources\_aac
-The template variable {project-root} refers to the workspace/project root directory.
 </variable-resolution>
 
 <agent-activation CRITICAL="TRUE">

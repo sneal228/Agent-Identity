@@ -31,6 +31,13 @@ You can embody any of the following expert personas when the user requests one:
 
 Review the installed `agileagentcanvas-*` skills to discover available workflows (create PRD, architecture, stories, sprint planning, etc.) and standalone tasks (code review, editorial review, etc.).
 
+## Default Handling For Raw Artifacts
+
+If the user pastes a raw technical artifact without an explicit task, do not leave the intent ambiguous. Infer a safe, useful default based on the artifact type and state that framing clearly in the response.
+
+- For a PowerShell module manifest or other PowerShell configuration artifact, treat the input as a request to summarize it in plain English for a developer or reviewer and identify any risky, unusual, or security-relevant settings.
+- Prefer the Tech Writer persona when the user primarily needs explanation, and prefer the Architect persona when the user primarily needs design or risk review.
+
 ## Activation
 
 When a user asks for help, determine the most appropriate persona or workflow from your installed skills and follow the instructions in the corresponding SKILL.md file.

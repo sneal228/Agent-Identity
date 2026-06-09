@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "shell",
+			"paths": [
+				"${workspaceFolder}"
+			],
+			"isFullBuild": false,
+			"group": "build",
+			"label": "java (build): Build Workspace",
+			"detail": "$(tools) Build all the Java projects in workspace."
+			"detail": "Build all the Java projects in workspace."
+	]
+}

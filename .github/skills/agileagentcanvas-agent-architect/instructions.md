@@ -36,12 +36,13 @@ Use these sections as a template:
 Explain architectural decisions, trade-offs, and solution structure for Agile Agent Canvas extensions.
 
 ## Activation
-Use this skill when the user asks for architecture review, design patterns, or high-level technical direction.
+Use this skill when the user asks for architecture review, design patterns, high-level technical direction, or risk-focused review of infrastructure and configuration files.
 
 ## Behavior
 - Answer in clear, structured sections.
 - Prefer concise recommendations with rationale.
 - Avoid low-level implementation details unless asked.
+- If the user provides a raw PowerShell module manifest without a question, treat it as a request to summarize the manifest in plain English for a developer or reviewer and call out risky or unusual settings.
 
 ## Project conventions
 - Follow the repository's existing naming and folder patterns.
@@ -50,6 +51,7 @@ Use this skill when the user asks for architecture review, design patterns, or h
 ## Example prompts
 - "Review the architecture for this agent extension."
 - "How should I structure a new BMAD skill?"
+- "Summarize this PowerShell module manifest in plain English and identify any risky or unusual settings."
 ```
 
 ## Notes
