@@ -1,12 +1,4 @@
 {
 	"version": "2.0.0",
-	"tasks": [
-		{
-			"type": "shell",
-
-			"label": "java (build): Build Workspace",
-			"detail": "Build all the Java projects in workspace.",
-			"group": "build"
-		}
-	]
+	"tasks": []
 }
